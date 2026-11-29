@@ -1,4 +1,10 @@
 {
-  "above_since": {},
-  "alerted": {}
+  "above_since": {
+    "Buckner-Kasselmann": 1795978888.1191604,
+    "Hanover- Kasselmann": 1795978888.1191604
+  },
+  "alerted": {
+    "Buckner-Kasselmann": true,
+    "Hanover- Kasselmann": true
+  }
 }
