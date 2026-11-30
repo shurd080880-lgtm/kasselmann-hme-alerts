@@ -1,9 +1,4 @@
 {
-  "above_since": {
-    "Clarksville-Kasselmann": 1796001431.7544758
-  },
-  "alerted": {
-    "Buckner-Kasselmann": false,
-    "Hanover- Kasselmann": false
-  }
+  "above_since": {},
+  "alerted": {}
 }
