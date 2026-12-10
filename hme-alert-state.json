@@ -1,10 +1,7 @@
 {
-  "above_since": {
-    "Buckner-Kasselmann": 1796865392.1019993,
-    "Eminence - Kasselmann": 1796865271.3704445
-  },
+  "above_since": {},
   "alerted": {
-    "Buckner-Kasselmann": true,
-    "Eminence - Kasselmann": true
+    "Buckner-Kasselmann": false,
+    "Eminence - Kasselmann": false
   }
 }
