@@ -7,6 +7,8 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from hme_reporting import start_reporting
+
 HME_URL = "https://hme-live2-leaderboard.azurewebsites.net/api/cib/lbdata/?storeUID=C261A68011D84960B705E846BC287752"
 ONESIGNAL_URL = "https://api.onesignal.com/notifications?c=push"
 APP_ID = "48b2684c-c9e3-466c-afe5-24779f7b2096"
@@ -348,12 +350,15 @@ def process_readings(state, readings, now):
 
 def main():
     state = load_state()
+    reporting = start_reporting(STORE_TARGETS)
     print("Kasselmann HME monitor started in continuous mode.", flush=True)
     print("HME notification hours: 7:00 AM-9:00 PM Eastern.", flush=True)
 
     while True:
         try:
             if not monitoring_active():
+                if reporting:
+                    reporting.observe({}, time.time())
                 if state.get("alerted") or state.get("above_since"):
                     reset_alert_state(state)
                     save_state(state)
@@ -364,6 +369,8 @@ def main():
             now = time.time()
             readings = fetch_readings()
             print(f"HME readings: {readings}", flush=True)
+            if reporting:
+                reporting.observe(readings, now)
             process_readings(state, readings, now)
             save_state(state)
         except Exception as error:
