@@ -1,4 +1,8 @@
 {
-  "above_since": {},
-  "alerted": {}
+  "above_since": {
+    "Clarksville-Kasselmann": 1797978664.9249272
+  },
+  "alerted": {
+    "Clarksville-Kasselmann": true
+  }
 }
