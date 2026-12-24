@@ -52,7 +52,7 @@ function monthRows(ss, m) {
 // Idempotent updates by incident ID, older retry versions cannot overwrite new ones.
 function upsert(ss, incidents) {
   const groups = {};
-  incidents.forEach(r => (groups[r.month] ||= []).push(r));
+  incidents.forEach(r => { if (!groups[r.month]) groups[r.month] = []; groups[r.month].push(r); });
   Object.keys(groups).forEach(m => {
     const sh = ensureTable(ss, 'Incidents '+m, HEADERS);
     const existing = monthRows(ss,m);
