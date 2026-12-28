@@ -1,12 +1,4 @@
 {
-  "above_since": {
-    "Buckner-Kasselmann": 1798421572.0814004,
-    "LaGrange -Kasselmann": 1798406900.7980947
-  },
-  "alerted": {
-    "Buckner-Kasselmann": true,
-    "Clarksville-Kasselmann": false,
-    "LaGrange -Kasselmann": true,
-    "Veterans-Kasselmann": false
-  }
+  "above_since": {},
+  "alerted": {}
 }
