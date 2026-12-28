@@ -1,12 +1,12 @@
 {
   "above_since": {
-    "Clarksville-Kasselmann": 1798406900.7980947,
-    "LaGrange -Kasselmann": 1798406900.7980947,
-    "Veterans-Kasselmann": 1798406900.7980947
+    "Buckner-Kasselmann": 1798421572.0814004,
+    "LaGrange -Kasselmann": 1798406900.7980947
   },
   "alerted": {
-    "Clarksville-Kasselmann": true,
+    "Buckner-Kasselmann": true,
+    "Clarksville-Kasselmann": false,
     "LaGrange -Kasselmann": true,
-    "Veterans-Kasselmann": true
+    "Veterans-Kasselmann": false
   }
 }
