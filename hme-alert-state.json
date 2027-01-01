@@ -1,9 +1,4 @@
 {
-  "above_since": {
-    "Clarksville-Kasselmann": 1798760882.840812
-  },
-  "alerted": {
-    "Clarksville-Kasselmann": true,
-    "Eminence - Kasselmann": false
-  }
+  "above_since": {},
+  "alerted": {}
 }
